@@ -1,0 +1,1453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smile ZONE Dental Clinic | Best Dental Clinic in Gurugram</title>
+<meta name="description" content="Best Dental Clinic providing Root Canal, Implants, Braces, Teeth Whitening and Smile Makeover. Smile ZONE Dental Clinic - Advanced care with modern technology.">
+<meta property="og:title" content="Smile ZONE Dental Clinic | Best Dental Clinic">
+<meta property="og:description" content="Advanced Dental Treatments with Modern Technology and Personalized Care.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Smile ZONE Dental Clinic">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "Smile ZONE Dental Clinic",
+  "telephone": "+919354251664",
+  "address": {"@type": "PostalAddress", "streetAddress": "House O, 9, Gali No. 17, Block O, Brahampuri, Seelampur", "addressLocality": "Delhi", "postalCode": "110053", "addressCountry": "IN"},
+  "openingHours": ["Mo-Sa 00:00-24:00", "Su 00:00-24:00"],
+  "priceRange": "$$",
+  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "159"}
+}
+</script>
+<style>
+:root {
+  --navy: #0A1628;
+  --sky: #2196F3;
+  --sky-light: #64B5F6;
+  --sky-pale: #E3F2FD;
+  --white: #FFFFFF;
+  --grey-light: #F4F7FB;
+  --grey-mid: #E8EEF6;
+  --grey-text: #6B7A99;
+  --text-dark: #0A1628;
+  --text-mid: #2D3A54;
+  --gradient-hero: linear-gradient(135deg, #0A1628 0%, #1565C0 50%, #0288D1 100%);
+  --gradient-card: linear-gradient(135deg, rgba(255,255,255,0.9) 0%, rgba(227,242,253,0.8) 100%);
+  --shadow-soft: 0 8px 32px rgba(10,22,40,0.08);
+  --shadow-card: 0 4px 24px rgba(33,150,243,0.12);
+  --shadow-hover: 0 16px 48px rgba(33,150,243,0.22);
+  --radius: 20px;
+  --radius-sm: 12px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Manrope', sans-serif;
+  color: var(--text-dark);
+  background: var(--white);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 { font-family: 'Poppins', sans-serif; }
+
+/* SCROLL PROGRESS */
+#scroll-progress {
+  position: fixed; top: 0; left: 0; height: 3px;
+  background: linear-gradient(90deg, var(--sky), #00BCD4);
+  z-index: 9999; width: 0%; transition: width 0.1s;
+}
+
+/* LOADING SCREEN */
+#loader {
+  position: fixed; inset: 0; background: var(--navy);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  z-index: 99999; transition: opacity 0.6s, visibility 0.6s;
+}
+#loader.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+.loader-logo { color: white; font-family: 'Poppins', sans-serif; font-size: 2rem; font-weight: 700; margin-bottom: 2rem; }
+.loader-logo span { color: var(--sky-light); }
+.loader-bar { width: 200px; height: 3px; background: rgba(255,255,255,0.2); border-radius: 10px; overflow: hidden; }
+.loader-fill { height: 100%; width: 0; background: linear-gradient(90deg, var(--sky), #00BCD4); border-radius: 10px; animation: loaderAnim 1.8s ease forwards; }
+@keyframes loaderAnim { to { width: 100%; } }
+.loader-tooth { font-size: 3rem; margin-bottom: 1rem; animation: bounce 0.8s ease infinite alternate; }
+@keyframes bounce { to { transform: translateY(-10px); } }
+
+/* NAVBAR */
+#navbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  padding: 1rem 0;
+  transition: all 0.4s ease;
+}
+#navbar.scrolled {
+  background: rgba(255,255,255,0.97);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 2px 24px rgba(10,22,40,0.1);
+  padding: 0.7rem 0;
+}
+.nav-inner {
+  max-width: 1280px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 2rem;
+}
+.nav-logo {
+  display: flex; align-items: center; gap: 0.6rem;
+  text-decoration: none;
+}
+.nav-logo-icon { font-size: 2rem; }
+.nav-logo-text { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 1.1rem; color: white; line-height: 1.2; transition: color 0.3s; }
+.nav-logo-text span { color: var(--sky-light); display: block; font-size: 0.7rem; font-weight: 400; letter-spacing: 2px; text-transform: uppercase; }
+#navbar.scrolled .nav-logo-text { color: var(--navy); }
+.nav-links { display: flex; align-items: center; gap: 0.2rem; list-style: none; }
+.nav-links a {
+  text-decoration: none; font-size: 0.85rem; font-weight: 500;
+  color: rgba(255,255,255,0.9); padding: 0.5rem 0.8rem;
+  border-radius: 8px; transition: all 0.3s;
+}
+.nav-links a:hover { background: rgba(255,255,255,0.15); color: white; }
+#navbar.scrolled .nav-links a { color: var(--text-mid); }
+#navbar.scrolled .nav-links a:hover { background: var(--sky-pale); color: var(--sky); }
+.nav-book {
+  background: linear-gradient(135deg, var(--sky), #1565C0);
+  color: white !important; padding: 0.6rem 1.4rem !important;
+  border-radius: 50px !important; font-weight: 600 !important;
+  box-shadow: 0 4px 16px rgba(33,150,243,0.4);
+}
+.nav-book:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(33,150,243,0.5) !important; background: rgba(0,0,0,0) !important; }
+.nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 5px; }
+.nav-hamburger span { width: 24px; height: 2px; background: white; border-radius: 2px; transition: all 0.3s; }
+#navbar.scrolled .nav-hamburger span { background: var(--navy); }
+.mobile-menu {
+  display: none; position: fixed; top: 70px; left: 0; right: 0;
+  background: rgba(255,255,255,0.98); backdrop-filter: blur(20px);
+  padding: 1rem; box-shadow: var(--shadow-soft); z-index: 999;
+  flex-direction: column; gap: 0.2rem;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a { text-decoration: none; color: var(--text-dark); padding: 0.8rem 1rem; border-radius: 10px; font-weight: 500; transition: all 0.2s; }
+.mobile-menu a:hover { background: var(--sky-pale); color: var(--sky); }
+
+/* HERO */
+#hero {
+  min-height: 100vh;
+  background: var(--gradient-hero);
+  display: flex; align-items: center; justify-content: center;
+  position: relative; overflow: hidden;
+}
+.hero-bg-grid {
+  position: absolute; inset: 0;
+  background-image: radial-gradient(circle at 20% 50%, rgba(33,150,243,0.15) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(0,188,212,0.1) 0%, transparent 40%);
+}
+.hero-circles {
+  position: absolute; inset: 0; pointer-events: none;
+}
+.hero-circle {
+  position: absolute; border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.06);
+  animation: rotateSlow 20s linear infinite;
+}
+.hero-circle:nth-child(1) { width: 600px; height: 600px; top: -100px; right: -100px; }
+.hero-circle:nth-child(2) { width: 400px; height: 400px; bottom: -50px; left: -100px; animation-direction: reverse; animation-duration: 15s; }
+@keyframes rotateSlow { to { transform: rotate(360deg); } }
+
+.hero-inner {
+  max-width: 1280px; margin: 0 auto; padding: 8rem 2rem 4rem;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;
+  position: relative; z-index: 2;
+}
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: rgba(255,255,255,0.1); backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.2); border-radius: 50px;
+  padding: 0.5rem 1.2rem; color: var(--sky-light);
+  font-size: 0.8rem; font-weight: 600; letter-spacing: 1px;
+  text-transform: uppercase; margin-bottom: 1.5rem;
+  animation: fadeSlideUp 0.6s ease both;
+}
+.hero-title {
+  font-size: clamp(2.2rem, 4vw, 3.8rem); font-weight: 800;
+  color: white; line-height: 1.15; margin-bottom: 1.2rem;
+  animation: fadeSlideUp 0.7s ease 0.1s both;
+}
+.hero-title .accent { color: var(--sky-light); }
+.hero-sub {
+  font-size: 1.05rem; color: rgba(255,255,255,0.75); line-height: 1.7;
+  margin-bottom: 2.2rem; max-width: 480px;
+  animation: fadeSlideUp 0.7s ease 0.2s both;
+}
+.hero-btns {
+  display: flex; gap: 1rem; flex-wrap: wrap;
+  animation: fadeSlideUp 0.7s ease 0.3s both;
+}
+.btn-primary {
+  background: white; color: var(--navy);
+  padding: 0.9rem 2rem; border-radius: 50px; font-weight: 700;
+  text-decoration: none; font-size: 0.95rem; display: inline-flex; align-items: center; gap: 0.5rem;
+  transition: all 0.3s; box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+.btn-primary:hover { transform: translateY(-3px); box-shadow: 0 16px 40px rgba(0,0,0,0.3); }
+.btn-wa {
+  background: linear-gradient(135deg, #25D366, #128C7E);
+  color: white; padding: 0.9rem 2rem; border-radius: 50px;
+  font-weight: 700; text-decoration: none; font-size: 0.95rem;
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  transition: all 0.3s; box-shadow: 0 8px 24px rgba(37,211,102,0.3);
+}
+.btn-wa:hover { transform: translateY(-3px); box-shadow: 0 16px 40px rgba(37,211,102,0.4); }
+.hero-stats {
+  display: flex; gap: 2rem; margin-top: 2.5rem;
+  animation: fadeSlideUp 0.7s ease 0.4s both;
+}
+.hero-stat h3 { font-size: 1.8rem; font-weight: 800; color: white; }
+.hero-stat p { font-size: 0.75rem; color: rgba(255,255,255,0.6); font-weight: 500; }
+.hero-stat h3 span { color: var(--sky-light); }
+
+.hero-visual {
+  display: flex; justify-content: center; align-items: center; position: relative;
+  animation: fadeSlideUp 0.8s ease 0.2s both;
+}
+.hero-card-main {
+  background: rgba(255,255,255,0.1); backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,0.2); border-radius: 24px;
+  overflow: hidden; width: 100%; max-width: 420px;
+  box-shadow: 0 24px 80px rgba(0,0,0,0.3);
+}
+.hero-card-main img { width: 100%; height: 280px; object-fit: cover; display: block; }
+.hero-card-info { padding: 1.5rem; }
+.hero-card-info h4 { color: white; font-weight: 700; font-size: 1.1rem; margin-bottom: 0.3rem; }
+.hero-card-info p { color: rgba(255,255,255,0.7); font-size: 0.85rem; }
+.hero-rating { display: flex; align-items: center; gap: 0.5rem; margin-top: 0.8rem; }
+.stars { color: #FFD700; font-size: 0.9rem; }
+
+/* Floating icons */
+.float-icon {
+  position: absolute;
+  background: rgba(255,255,255,0.12); backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.2); border-radius: 16px;
+  padding: 0.8rem; font-size: 1.5rem;
+  animation: floatAnim 3s ease-in-out infinite;
+}
+.float-icon:nth-child(2) { top: -20px; right: -20px; animation-delay: 0.5s; }
+.float-icon:nth-child(3) { bottom: 60px; left: -30px; animation-delay: 1s; animation-duration: 3.5s; }
+.float-icon:nth-child(4) { top: 50%; right: -40px; animation-delay: 1.5s; animation-duration: 2.8s; }
+@keyframes floatAnim {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* SECTIONS */
+section { padding: 6rem 0; }
+.container { max-width: 1280px; margin: 0 auto; padding: 0 2rem; }
+.section-badge {
+  display: inline-block; background: var(--sky-pale); color: var(--sky);
+  padding: 0.4rem 1.2rem; border-radius: 50px; font-size: 0.75rem;
+  font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+.section-title {
+  font-size: clamp(1.8rem, 3vw, 2.8rem); font-weight: 800;
+  color: var(--navy); line-height: 1.2; margin-bottom: 1rem;
+}
+.section-title span { color: var(--sky); }
+.section-sub { font-size: 1rem; color: var(--grey-text); max-width: 560px; line-height: 1.7; }
+.section-header { text-align: center; margin-bottom: 4rem; }
+.section-header .section-sub { margin: 0 auto; }
+
+/* ABOUT */
+#about { background: var(--grey-light); }
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+.about-imgs { position: relative; }
+.about-img-main {
+  width: 100%; border-radius: 24px; overflow: hidden;
+  box-shadow: 0 20px 60px rgba(10,22,40,0.15);
+}
+.about-img-main img { width: 100%; height: 380px; object-fit: cover; display: block; }
+.about-img-thumb {
+  position: absolute; bottom: -20px; right: -20px;
+  width: 180px; border-radius: 16px; overflow: hidden;
+  box-shadow: 0 12px 40px rgba(10,22,40,0.2);
+  border: 4px solid white;
+}
+.about-img-thumb img { width: 100%; height: 130px; object-fit: cover; display: block; }
+.about-exp-badge {
+  position: absolute; top: 20px; left: -20px;
+  background: linear-gradient(135deg, var(--sky), #1565C0);
+  color: white; border-radius: 16px; padding: 1rem 1.2rem;
+  text-align: center; box-shadow: 0 8px 24px rgba(33,150,243,0.4);
+}
+.about-exp-badge h3 { font-size: 2rem; font-weight: 800; }
+.about-exp-badge p { font-size: 0.7rem; opacity: 0.9; }
+.about-content { }
+.about-features { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2rem; }
+.about-feature {
+  background: white; border-radius: var(--radius-sm); padding: 1.2rem;
+  display: flex; align-items: flex-start; gap: 0.8rem;
+  box-shadow: var(--shadow-soft); transition: all 0.3s;
+}
+.about-feature:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); }
+.about-feature-icon { font-size: 1.5rem; flex-shrink: 0; }
+.about-feature h4 { font-size: 0.85rem; font-weight: 700; color: var(--navy); margin-bottom: 0.2rem; }
+.about-feature p { font-size: 0.75rem; color: var(--grey-text); }
+
+/* SERVICES */
+#services { background: white; }
+.services-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; }
+.service-card {
+  background: white; border-radius: var(--radius); overflow: hidden;
+  box-shadow: var(--shadow-soft); border: 1px solid var(--grey-mid);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  cursor: pointer;
+}
+.service-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-hover); border-color: rgba(33,150,243,0.3); }
+.service-img { height: 160px; overflow: hidden; position: relative; }
+.service-img-placeholder {
+  width: 100%; height: 100%;
+  background: linear-gradient(135deg, var(--sky-pale), var(--grey-mid));
+  display: flex; align-items: center; justify-content: center; font-size: 3rem;
+}
+.service-body { padding: 1.5rem; }
+.service-icon { font-size: 1.6rem; margin-bottom: 0.8rem; display: block; }
+.service-body h3 { font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 0.5rem; }
+.service-body p { font-size: 0.82rem; color: var(--grey-text); line-height: 1.6; margin-bottom: 1.2rem; }
+.service-btns { display: flex; gap: 0.6rem; }
+.btn-learn {
+  flex: 1; text-align: center; padding: 0.55rem 0.8rem;
+  border: 1.5px solid var(--sky); color: var(--sky);
+  border-radius: 50px; font-size: 0.78rem; font-weight: 600;
+  text-decoration: none; transition: all 0.3s;
+}
+.btn-learn:hover { background: var(--sky); color: white; }
+.btn-book-s {
+  flex: 1; text-align: center; padding: 0.55rem 0.8rem;
+  background: linear-gradient(135deg, var(--sky), #1565C0);
+  color: white; border-radius: 50px; font-size: 0.78rem;
+  font-weight: 600; text-decoration: none; transition: all 0.3s;
+}
+.btn-book-s:hover { transform: scale(1.03); box-shadow: 0 6px 20px rgba(33,150,243,0.4); }
+
+/* WHY US */
+#why-us { background: var(--grey-light); }
+.why-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.5rem; }
+.why-card {
+  background: white; border-radius: var(--radius); padding: 2rem;
+  text-align: center; box-shadow: var(--shadow-soft);
+  border: 1px solid var(--grey-mid); transition: all 0.4s;
+  position: relative; overflow: hidden;
+}
+.why-card::before {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(135deg, var(--sky), #1565C0);
+  opacity: 0; transition: opacity 0.4s;
+}
+.why-card:hover::before { opacity: 1; }
+.why-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-hover); }
+.why-card:hover * { color: white !important; }
+.why-card * { position: relative; z-index: 1; transition: color 0.4s; }
+.why-icon { font-size: 2.5rem; margin-bottom: 1rem; display: block; }
+.why-card h3 { font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 0.5rem; }
+.why-card p { font-size: 0.82rem; color: var(--grey-text); line-height: 1.6; }
+
+/* DOCTORS */
+#doctors { background: white; }
+.doctors-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2rem; }
+.doctor-card {
+  background: white; border-radius: var(--radius); overflow: hidden;
+  box-shadow: var(--shadow-soft); border: 1px solid var(--grey-mid);
+  transition: all 0.4s;
+}
+.doctor-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-hover); }
+.doctor-img { height: 280px; overflow: hidden; position: relative; }
+.doctor-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
+.doctor-card:hover .doctor-img img { transform: scale(1.05); }
+.doctor-img-placeholder {
+  width: 100%; height: 100%;
+  background: linear-gradient(135deg, #0A1628, #1565C0);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 6rem; color: rgba(255,255,255,0.3);
+}
+.doctor-overlay {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  background: linear-gradient(to top, rgba(10,22,40,0.9), transparent);
+  padding: 1.5rem 1.2rem 1rem;
+}
+.doctor-overlay h3 { color: white; font-weight: 700; font-size: 1.1rem; }
+.doctor-overlay p { color: rgba(255,255,255,0.8); font-size: 0.8rem; }
+.doctor-body { padding: 1.5rem; }
+.doctor-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1rem; }
+.doctor-tag {
+  background: var(--sky-pale); color: var(--sky);
+  padding: 0.3rem 0.8rem; border-radius: 50px; font-size: 0.72rem; font-weight: 600;
+}
+.doctor-socials { display: flex; gap: 0.5rem; margin-bottom: 1rem; }
+.social-btn {
+  width: 36px; height: 36px; border-radius: 10px;
+  background: var(--grey-light); display: flex; align-items: center; justify-content: center;
+  font-size: 1rem; text-decoration: none; transition: all 0.3s;
+}
+.social-btn:hover { background: var(--sky); transform: translateY(-2px); }
+.btn-book-doc {
+  width: 100%; padding: 0.8rem; background: linear-gradient(135deg, var(--sky), #1565C0);
+  color: white; border: none; border-radius: 50px; font-weight: 700;
+  font-size: 0.9rem; cursor: pointer; transition: all 0.3s; font-family: 'Manrope', sans-serif;
+}
+.btn-book-doc:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(33,150,243,0.4); }
+
+/* GALLERY */
+#gallery { background: var(--grey-light); }
+.gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.gallery-item {
+  border-radius: var(--radius-sm); overflow: hidden; cursor: pointer;
+  position: relative; aspect-ratio: 4/3;
+}
+.gallery-item:nth-child(1) { grid-column: span 2; }
+.gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; display: block; }
+.gallery-item:hover img { transform: scale(1.08); }
+.gallery-overlay {
+  position: absolute; inset: 0; background: rgba(10,22,40,0.5);
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; transition: opacity 0.3s; color: white; font-size: 2rem;
+}
+.gallery-item:hover .gallery-overlay { opacity: 1; }
+.gallery-placeholder {
+  width: 100%; height: 100%;
+  background: linear-gradient(135deg, #0A1628, #1565C0);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  color: rgba(255,255,255,0.5); font-size: 2rem;
+}
+.gallery-placeholder span { font-size: 0.75rem; margin-top: 0.5rem; font-family: 'Manrope',sans-serif; }
+
+/* Lightbox */
+#lightbox {
+  display: none; position: fixed; inset: 0; z-index: 9998;
+  background: rgba(0,0,0,0.95); align-items: center; justify-content: center;
+}
+#lightbox.active { display: flex; }
+#lightbox img { max-width: 90vw; max-height: 85vh; border-radius: 12px; object-fit: contain; }
+#lightbox-close {
+  position: absolute; top: 1rem; right: 1.5rem;
+  color: white; font-size: 2rem; cursor: pointer; z-index: 9999;
+}
+
+/* BEFORE-AFTER */
+#before-after { background: white; }
+.ba-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
+.ba-card { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-soft); }
+.ba-imgs { display: grid; grid-template-columns: 1fr 1fr; position: relative; }
+.ba-half { overflow: hidden; }
+.ba-half img { width: 100%; height: 200px; object-fit: cover; display: block; transition: transform 0.5s; }
+.ba-card:hover .ba-half img { transform: scale(1.05); }
+.ba-label {
+  position: absolute; top: 10px; font-size: 0.7rem; font-weight: 800;
+  padding: 0.3rem 0.8rem; border-radius: 50px; text-transform: uppercase;
+}
+.ba-label.before { left: 10px; background: rgba(0,0,0,0.7); color: white; }
+.ba-label.after { right: 10px; background: linear-gradient(135deg, var(--sky), #1565C0); color: white; }
+.ba-divider { position: absolute; top: 0; bottom: 0; left: 50%; width: 2px; background: white; }
+.ba-body { padding: 1.2rem; background: white; }
+.ba-body h4 { font-size: 0.95rem; font-weight: 700; color: var(--navy); }
+.ba-body p { font-size: 0.8rem; color: var(--grey-text); margin-top: 0.3rem; }
+
+/* TESTIMONIALS */
+#testimonials { background: var(--grey-light); }
+.testimonials-slider { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
+.testimonial-card {
+  background: white; border-radius: var(--radius); padding: 1.8rem;
+  box-shadow: var(--shadow-soft); border: 1px solid var(--grey-mid);
+  transition: all 0.3s;
+}
+.testimonial-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); }
+.t-stars { color: #FFD700; font-size: 1rem; margin-bottom: 1rem; }
+.t-text { font-size: 0.88rem; color: var(--text-mid); line-height: 1.7; font-style: italic; margin-bottom: 1.5rem; }
+.t-author { display: flex; align-items: center; gap: 0.8rem; }
+.t-avatar {
+  width: 44px; height: 44px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--sky), #1565C0);
+  display: flex; align-items: center; justify-content: center;
+  color: white; font-weight: 700; font-size: 1rem; flex-shrink: 0;
+}
+.t-name { font-weight: 700; font-size: 0.9rem; color: var(--navy); }
+.t-role { font-size: 0.75rem; color: var(--grey-text); }
+.t-google { margin-left: auto; font-size: 1rem; color: #4285F4; }
+
+/* FAQ */
+#faq { background: white; }
+.faq-list { max-width: 760px; margin: 0 auto; }
+.faq-item {
+  border: 1px solid var(--grey-mid); border-radius: var(--radius-sm);
+  margin-bottom: 0.8rem; overflow: hidden; transition: all 0.3s;
+}
+.faq-item.open { border-color: var(--sky); box-shadow: 0 4px 20px rgba(33,150,243,0.12); }
+.faq-q {
+  padding: 1.3rem 1.5rem; display: flex; align-items: center; justify-content: space-between;
+  cursor: pointer; font-weight: 600; color: var(--navy); font-size: 0.95rem;
+  transition: background 0.2s;
+}
+.faq-q:hover { background: var(--grey-light); }
+.faq-item.open .faq-q { color: var(--sky); }
+.faq-icon { font-size: 1.2rem; transition: transform 0.3s; flex-shrink: 0; }
+.faq-item.open .faq-icon { transform: rotate(45deg); }
+.faq-a {
+  max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.3s;
+  padding: 0 1.5rem; color: var(--grey-text); font-size: 0.88rem; line-height: 1.7;
+}
+.faq-a.open { max-height: 300px; padding: 0 1.5rem 1.3rem; }
+
+/* APPOINTMENT */
+#appointment { background: linear-gradient(135deg, #0A1628, #1565C0); }
+#appointment .section-title { color: white; }
+#appointment .section-badge { background: rgba(255,255,255,0.15); color: rgba(255,255,255,0.9); }
+#appointment .section-sub { color: rgba(255,255,255,0.7); }
+.appt-card {
+  background: rgba(255,255,255,0.07); backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,0.15); border-radius: 28px;
+  padding: 3rem; max-width: 860px; margin: 0 auto;
+}
+.appt-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+.appt-full { grid-column: span 2; }
+.form-group { display: flex; flex-direction: column; gap: 0.4rem; }
+.form-label { font-size: 0.8rem; font-weight: 600; color: rgba(255,255,255,0.8); }
+.form-input, .form-select, .form-textarea {
+  padding: 0.9rem 1.1rem; border-radius: 12px;
+  background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2);
+  color: white; font-family: 'Manrope', sans-serif; font-size: 0.88rem;
+  transition: all 0.3s; outline: none;
+}
+.form-input::placeholder, .form-textarea::placeholder { color: rgba(255,255,255,0.4); }
+.form-input:focus, .form-select:focus, .form-textarea:focus {
+  border-color: var(--sky-light); background: rgba(255,255,255,0.15);
+  box-shadow: 0 0 0 3px rgba(33,150,243,0.2);
+}
+.form-select option { background: var(--navy); color: white; }
+.form-textarea { resize: vertical; min-height: 100px; }
+.btn-submit {
+  width: 100%; padding: 1rem; background: white; color: var(--navy);
+  border: none; border-radius: 50px; font-weight: 800; font-size: 1rem;
+  cursor: pointer; transition: all 0.3s; font-family: 'Poppins', sans-serif;
+  display: flex; align-items: center; justify-content: center; gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+.btn-submit:hover { transform: translateY(-3px); box-shadow: 0 16px 40px rgba(0,0,0,0.3); }
+
+/* Popup */
+#popup {
+  display: none; position: fixed; inset: 0; z-index: 9999;
+  background: rgba(0,0,0,0.6); align-items: center; justify-content: center;
+  backdrop-filter: blur(4px);
+}
+#popup.active { display: flex; }
+.popup-card {
+  background: white; border-radius: 24px; padding: 3rem;
+  text-align: center; max-width: 400px; width: 90%;
+  animation: scaleIn 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+@keyframes scaleIn { from { transform: scale(0.7); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+.popup-icon { font-size: 4rem; margin-bottom: 1rem; }
+.popup-card h3 { font-size: 1.4rem; font-weight: 800; color: var(--navy); margin-bottom: 0.5rem; }
+.popup-card p { color: var(--grey-text); margin-bottom: 1.5rem; }
+.btn-popup-close {
+  background: linear-gradient(135deg, var(--sky), #1565C0);
+  color: white; border: none; padding: 0.8rem 2rem;
+  border-radius: 50px; font-weight: 700; cursor: pointer;
+  font-family: 'Manrope', sans-serif; font-size: 0.9rem;
+}
+
+/* CONTACT */
+#contact { background: var(--grey-light); }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+.contact-cards { display: flex; flex-direction: column; gap: 1rem; }
+.contact-card {
+  background: white; border-radius: var(--radius-sm); padding: 1.4rem;
+  display: flex; align-items: center; gap: 1rem;
+  box-shadow: var(--shadow-soft); transition: all 0.3s;
+}
+.contact-card:hover { transform: translateX(6px); box-shadow: var(--shadow-hover); }
+.contact-icon {
+  width: 48px; height: 48px; border-radius: 14px;
+  background: var(--sky-pale); display: flex; align-items: center; justify-content: center;
+  font-size: 1.3rem; flex-shrink: 0;
+}
+.contact-info h4 { font-size: 0.85rem; font-weight: 700; color: var(--navy); margin-bottom: 0.2rem; }
+.contact-info p, .contact-info a { font-size: 0.82rem; color: var(--grey-text); text-decoration: none; }
+.hours-card {
+  background: white; border-radius: var(--radius-sm); padding: 1.5rem;
+  box-shadow: var(--shadow-soft); margin-top: 1rem;
+}
+.hours-card h4 { font-size: 0.9rem; font-weight: 700; color: var(--navy); margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+.hours-row { display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid var(--grey-mid); font-size: 0.82rem; }
+.hours-row:last-child { border: none; }
+.hours-row span:first-child { color: var(--text-mid); font-weight: 500; }
+.hours-row span:last-child { color: var(--sky); font-weight: 600; }
+.map-container { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-soft); height: 100%; min-height: 400px; }
+.map-container iframe { width: 100%; height: 100%; border: none; min-height: 400px; }
+
+/* FOOTER */
+footer { background: var(--navy); color: white; padding: 4rem 0 2rem; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
+.footer-brand p { color: rgba(255,255,255,0.6); font-size: 0.85rem; line-height: 1.7; margin: 1rem 0; }
+.footer-social { display: flex; gap: 0.6rem; }
+.footer-social a {
+  width: 38px; height: 38px; border-radius: 10px;
+  background: rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center;
+  color: rgba(255,255,255,0.7); text-decoration: none; font-size: 1rem; transition: all 0.3s;
+}
+.footer-social a:hover { background: var(--sky); color: white; }
+.footer-col h4 { font-size: 0.9rem; font-weight: 700; margin-bottom: 1rem; color: white; }
+.footer-col ul { list-style: none; }
+.footer-col ul li { margin-bottom: 0.6rem; }
+.footer-col ul li a { color: rgba(255,255,255,0.6); text-decoration: none; font-size: 0.82rem; transition: color 0.2s; }
+.footer-col ul li a:hover { color: var(--sky-light); }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 2rem; display: flex; align-items: center; justify-content: space-between; }
+.footer-bottom p { font-size: 0.8rem; color: rgba(255,255,255,0.4); }
+
+/* FLOATS */
+.float-wa {
+  position: fixed; bottom: 2rem; right: 2rem; z-index: 900;
+  width: 56px; height: 56px; border-radius: 50%;
+  background: linear-gradient(135deg, #25D366, #128C7E);
+  display: flex; align-items: center; justify-content: center;
+  color: white; font-size: 1.6rem; text-decoration: none;
+  box-shadow: 0 8px 24px rgba(37,211,102,0.4);
+  animation: pulse 2s ease infinite;
+}
+.float-call {
+  position: fixed; bottom: 2rem; left: 2rem; z-index: 900;
+  width: 56px; height: 56px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--sky), #1565C0);
+  display: flex; align-items: center; justify-content: center;
+  color: white; font-size: 1.4rem; text-decoration: none;
+  box-shadow: 0 8px 24px rgba(33,150,243,0.4);
+  transition: transform 0.3s;
+}
+.float-call:hover { transform: scale(1.1); }
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 8px 24px rgba(37,211,102,0.4); }
+  50% { box-shadow: 0 8px 40px rgba(37,211,102,0.7), 0 0 0 12px rgba(37,211,102,0.1); }
+}
+.back-top {
+  position: fixed; bottom: 5.5rem; right: 2rem; z-index: 900;
+  width: 42px; height: 42px; border-radius: 12px;
+  background: white; box-shadow: var(--shadow-card);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--navy); font-size: 1.1rem; cursor: pointer;
+  border: 1px solid var(--grey-mid); transition: all 0.3s;
+  opacity: 0; pointer-events: none;
+}
+.back-top.visible { opacity: 1; pointer-events: all; }
+.back-top:hover { background: var(--sky); color: white; transform: translateY(-2px); }
+
+/* DARK MODE */
+body.dark {
+  --grey-light: #0E1A2E; --white: #111D30;
+  --grey-mid: #1A2A44; --text-dark: #F0F4FF;
+  --text-mid: #B0C0D8; --grey-text: #8090A8;
+  --shadow-soft: 0 8px 32px rgba(0,0,0,0.3);
+}
+body.dark #navbar.scrolled { background: rgba(14,26,46,0.97); }
+body.dark .service-card, body.dark .why-card, body.dark .testimonial-card,
+body.dark .doctor-card, body.dark .about-feature, body.dark .contact-card,
+body.dark .hours-card, body.dark .faq-item { background: #0E1A2E; border-color: #1A2A44; }
+body.dark .appt-card { background: rgba(255,255,255,0.05); }
+body.dark .section-title { color: #F0F4FF; }
+body.dark .doctor-overlay h3, body.dark .ba-body h4 { color: white; }
+body.dark .hours-card h4, body.dark .faq-q, body.dark .contact-card .contact-info h4 { color: #F0F4FF; }
+
+.dark-toggle {
+  position: fixed; top: 50%; right: 0; transform: translateY(-50%);
+  z-index: 800; background: white; border: 1px solid var(--grey-mid);
+  border-radius: 12px 0 0 12px; padding: 0.6rem 0.7rem;
+  cursor: pointer; box-shadow: var(--shadow-soft);
+  font-size: 1.1rem; transition: all 0.3s;
+}
+body.dark .dark-toggle { background: #0E1A2E; }
+
+/* CURSOR */
+.custom-cursor {
+  width: 20px; height: 20px; border-radius: 50%;
+  background: rgba(33,150,243,0.5); position: fixed;
+  pointer-events: none; z-index: 99998; transition: transform 0.1s;
+  mix-blend-mode: multiply;
+}
+
+/* ANIMATIONS */
+.animate-in {
+  opacity: 0; transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.animate-in.visible { opacity: 1; transform: translateY(0); }
+.animate-in-delay-1 { transition-delay: 0.1s; }
+.animate-in-delay-2 { transition-delay: 0.2s; }
+.animate-in-delay-3 { transition-delay: 0.3s; }
+.animate-in-delay-4 { transition-delay: 0.4s; }
+
+/* COUNTER */
+.counter-section { padding: 4rem 0; background: linear-gradient(135deg, var(--sky), #1565C0); }
+.counter-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 2rem; text-align: center; }
+.counter-item h2 { font-size: 2.5rem; font-weight: 800; color: white; }
+.counter-item h2 span { color: rgba(255,255,255,0.8); font-size: 1.5rem; }
+.counter-item p { color: rgba(255,255,255,0.8); font-size: 0.85rem; margin-top: 0.3rem; }
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .about-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .hero-inner { grid-template-columns: 1fr; text-align: center; }
+  .hero-sub { max-width: 100%; }
+  .hero-btns { justify-content: center; }
+  .hero-stats { justify-content: center; }
+  .hero-visual { display: none; }
+  .contact-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+  .nav-links, .nav-book { display: none; }
+  .nav-hamburger { display: flex; }
+  section { padding: 4rem 0; }
+  .gallery-grid { grid-template-columns: 1fr 1fr; }
+  .gallery-item:nth-child(1) { grid-column: span 2; }
+  .counter-grid { grid-template-columns: repeat(2,1fr); }
+  .appt-grid { grid-template-columns: 1fr; }
+  .appt-full { grid-column: span 1; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .footer-bottom { flex-direction: column; gap: 1rem; text-align: center; }
+  .about-features { grid-template-columns: 1fr; }
+  .about-img-thumb { display: none; }
+}
+@media (max-width: 480px) {
+  .gallery-grid { grid-template-columns: 1fr; }
+  .gallery-item:nth-child(1) { grid-column: span 1; }
+  .hero-stats { flex-direction: column; gap: 1rem; }
+  .ba-imgs { grid-template-columns: 1fr; }
+  .ba-label.after { top: auto; bottom: 10px; left: 10px; right: auto; }
+}
+</style>
+</head>
+<body>
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-tooth">🦷</div>
+  <div class="loader-logo">Smile <span>ZONE</span></div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- SCROLL PROGRESS -->
+<div id="scroll-progress"></div>
+
+<!-- CUSTOM CURSOR -->
+<div class="custom-cursor" id="cursor"></div>
+
+<!-- DARK MODE TOGGLE -->
+<button class="dark-toggle" id="darkToggle" title="Toggle dark mode">🌙</button>
+
+<!-- FLOATING BUTTONS -->
+<a href="https://wa.me/919354251664" target="_blank" class="float-wa" title="WhatsApp">💬</a>
+<a href="tel:+919354251664" class="float-call" title="Call Us">📞</a>
+<div class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <span class="nav-logo-icon">🦷</span>
+      <div class="nav-logo-text">Smile ZONE<span>Dental Clinic</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#doctors">Doctors</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#faq">FAQs</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#appointment" class="nav-book">Book Appointment</a></li>
+    </ul>
+    <div class="nav-hamburger" id="hamburger" onclick="toggleMobile()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMobile()">About</a>
+  <a href="#services" onclick="closeMobile()">Services</a>
+  <a href="#gallery" onclick="closeMobile()">Gallery</a>
+  <a href="#doctors" onclick="closeMobile()">Doctors</a>
+  <a href="#testimonials" onclick="closeMobile()">Reviews</a>
+  <a href="#faq" onclick="closeMobile()">FAQs</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+  <a href="#appointment" onclick="closeMobile()" style="background:var(--sky);color:white;border-radius:10px;">Book Appointment</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-circles">
+    <div class="hero-circle"></div>
+    <div class="hero-circle"></div>
+  </div>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">⭐ Trusted by 5000+ Happy Patients</div>
+      <h1 class="hero-title">Your Smile Deserves<br>the <span class="accent">Best Care</span></h1>
+      <p class="hero-sub">Advanced Dental Treatments with Modern Technology and Personalized Care. Experience painless dentistry in a warm, welcoming environment.</p>
+      <div class="hero-btns">
+        <a href="#appointment" class="btn-primary">📅 Book Appointment</a>
+        <a href="https://wa.me/919354251664" target="_blank" class="btn-wa">💬 Chat on WhatsApp</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><h3><span id="c1">0</span>+</h3><p>Happy Patients</p></div>
+        <div class="hero-stat"><h3><span id="c2">0</span></h3><p>Google Reviews</p></div>
+        <div class="hero-stat"><h3><span id="c3">0</span>★</h3><p>Google Rating</p></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="float-icon" style="top:-15px;left:-15px;">🦷</div>
+      <div class="float-icon">😁</div>
+      <div class="float-icon">🔬</div>
+      <div class="float-icon">✨</div>
+      <div class="hero-card-main">
+        <img src="/mnt/user-data/uploads/1782725146823_image.png" alt="Smile ZONE Dental Clinic" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 280%22><rect fill=%22%231565C0%22 width=%22400%22 height=%22280%22/><text x=%22200%22 y=%22130%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2260%22>🦷</text><text x=%22200%22 y=%22180%22 text-anchor=%22middle%22 fill=%22rgba(255,255,255,0.7)%22 font-size=%2218%22>Smile ZONE Clinic</text></svg>'">
+        <div class="hero-card-info">
+          <h4>Smile ZONE Dental Clinic</h4>
+          <p>Brahampuri, Seelampur, Delhi • Open 24 Hours</p>
+          <div class="hero-rating">
+            <span class="stars">★★★★★</span>
+            <span style="color:white;font-size:0.8rem;font-weight:600;">4.9 · 159 Google Reviews</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COUNTER -->
+<div class="counter-section">
+  <div class="container">
+    <div class="counter-grid">
+      <div class="counter-item animate-in"><h2><span class="count" data-target="5000">0</span>+</h2><p>Happy Patients Treated</p></div>
+      <div class="counter-item animate-in animate-in-delay-1"><h2><span class="count" data-target="12">0</span>+</h2><p>Years of Excellence</p></div>
+      <div class="counter-item animate-in animate-in-delay-2"><h2><span class="count" data-target="15">0</span>+</h2><p>Dental Services</p></div>
+      <div class="counter-item animate-in animate-in-delay-3"><h2><span class="count" data-target="99">0</span>%</h2><p>Patient Satisfaction</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-imgs animate-in">
+        <div class="about-exp-badge"><h3>12+</h3><p>Years of Care</p></div>
+        <div class="about-img-main">
+          <img src="/mnt/user-data/uploads/1782725146823_image.png" alt="Smile ZONE Clinic" onerror="this.style.display='none';this.parentElement.innerHTML='<div style=\'background:linear-gradient(135deg,#0A1628,#1565C0);height:380px;display:flex;align-items:center;justify-content:center;font-size:6rem;\'>🦷</div>'">
+        </div>
+        <div class="about-img-thumb">
+          <img src="/mnt/user-data/uploads/1782725172973_image.png" alt="Clinic interior" onerror="this.style.display='none'">
+        </div>
+      </div>
+      <div class="about-content animate-in animate-in-delay-2">
+        <div class="section-badge">About Us</div>
+        <h2 class="section-title">Caring for Your <span>Smile</span> Since Years</h2>
+        <p style="color:var(--grey-text);line-height:1.8;margin-bottom:1rem;">At Smile ZONE, we blend cutting-edge dental technology with compassionate care. Our mission is to give every patient the confidence of a healthy, beautiful smile in a relaxed and comfortable environment.</p>
+        <p style="color:var(--grey-text);line-height:1.8;">We believe that excellent dental care should be accessible, affordable, and anxiety-free. Our team of experienced professionals uses the latest techniques to ensure the best outcomes for every patient.</p>
+        <div class="about-features">
+          <div class="about-feature"><span class="about-feature-icon">🏆</span><div><h4>Award-Winning Care</h4><p>Recognized for excellence in patient outcomes</p></div></div>
+          <div class="about-feature"><span class="about-feature-icon">🔬</span><div><h4>Modern Equipment</h4><p>Digital X-rays, laser dentistry & more</p></div></div>
+          <div class="about-feature"><span class="about-feature-icon">❤️</span><div><h4>Patient First</h4><p>Comfort and satisfaction always prioritized</p></div></div>
+          <div class="about-feature"><span class="about-feature-icon">🧼</span><div><h4>Sterilized & Safe</h4><p>International sterilization protocols</p></div></div>
+          <div class="about-feature"><span class="about-feature-icon">👨‍⚕️</span><div><h4>Friendly Staff</h4><p>Warm, welcoming team always ready to help</p></div></div>
+          <div class="about-feature"><span class="about-feature-icon">🚨</span><div><h4>Emergency Support</h4><p>Available for dental emergencies anytime</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="section-header animate-in">
+      <div class="section-badge">Our Services</div>
+      <h2 class="section-title">Comprehensive <span>Dental Care</span></h2>
+      <p class="section-sub">From routine cleanings to complete smile makeovers — we offer the full spectrum of dental treatments under one roof.</p>
+    </div>
+    <div class="services-grid" id="servicesGrid"></div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section id="why-us">
+  <div class="container">
+    <div class="section-header animate-in">
+      <div class="section-badge">Why Choose Us</div>
+      <h2 class="section-title">Why Patients <span>Trust Us</span></h2>
+      <p class="section-sub">We go beyond dentistry — we deliver experiences that make you look forward to your next visit.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card animate-in"><span class="why-icon">👨‍⚕️</span><h3>Experienced Doctors</h3><p>Highly qualified dentists with years of specialized training and thousands of successful procedures.</p></div>
+      <div class="why-card animate-in animate-in-delay-1"><span class="why-icon">💻</span><h3>Latest Technology</h3><p>State-of-the-art digital equipment for accurate diagnosis and minimally invasive treatments.</p></div>
+      <div class="why-card animate-in animate-in-delay-2"><span class="why-icon">💰</span><h3>Affordable Pricing</h3><p>Premium dental care at transparent, competitive prices with flexible payment options available.</p></div>
+      <div class="why-card animate-in animate-in-delay-3"><span class="why-icon">😌</span><h3>Pain-Free Dentistry</h3><p>Advanced pain management techniques ensure your treatment is comfortable and stress-free.</p></div>
+      <div class="why-card animate-in"><span class="why-icon">🧼</span><h3>Sterilized Equipment</h3><p>Strict international sterilization protocols to ensure your complete safety every visit.</p></div>
+      <div class="why-card animate-in animate-in-delay-1"><span class="why-icon">🌟</span><h3>Friendly Environment</h3><p>A warm, welcoming clinic designed to make you feel at home from the moment you arrive.</p></div>
+      <div class="why-card animate-in animate-in-delay-2"><span class="why-icon">🚨</span><h3>Emergency Support</h3><p>Dedicated emergency dental care available for urgent situations when you need us most.</p></div>
+      <div class="why-card animate-in animate-in-delay-3"><span class="why-icon">✅</span><h3>100% Satisfaction</h3><p>Our commitment to excellence ensures every patient leaves with a healthy, beautiful smile.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCTORS -->
+<section id="doctors">
+  <div class="container">
+    <div class="section-header animate-in">
+      <div class="section-badge">Our Team</div>
+      <h2 class="section-title">Meet Our <span>Expert Doctors</span></h2>
+      <p class="section-sub">Our team of experienced specialists is dedicated to providing the highest standard of dental care.</p>
+    </div>
+    <div class="doctors-grid">
+      <div class="doctor-card animate-in">
+        <div class="doctor-img">
+          <div class="doctor-img-placeholder">👨‍⚕️</div>
+          <div class="doctor-overlay"><h3>Dr. Principal Dentist</h3><p>Chief Dental Surgeon</p></div>
+        </div>
+        <div class="doctor-body">
+          <div class="doctor-tags"><span class="doctor-tag">BDS, MDS</span><span class="doctor-tag">12+ Years</span><span class="doctor-tag">Implants</span></div>
+          <p style="font-size:0.82rem;color:var(--grey-text);line-height:1.6;margin-bottom:1rem;">Specialist in dental implants, cosmetic dentistry, and full smile makeovers. Trained from premier dental institutes with a passion for painless care.</p>
+          <div class="doctor-socials">
+            <a href="#" class="social-btn">in</a>
+            <a href="#" class="social-btn">f</a>
+            <a href="#" class="social-btn">📷</a>
+          </div>
+          <button class="btn-book-doc" onclick="document.getElementById('appointment').scrollIntoView({behavior:'smooth'})">📅 Book Appointment</button>
+        </div>
+      </div>
+      <div class="doctor-card animate-in animate-in-delay-1">
+        <div class="doctor-img">
+          <div class="doctor-img-placeholder">👩‍⚕️</div>
+          <div class="doctor-overlay"><h3>Dr. Associate Dentist</h3><p>Orthodontics & Cosmetic</p></div>
+        </div>
+        <div class="doctor-body">
+          <div class="doctor-tags"><span class="doctor-tag">BDS</span><span class="doctor-tag">8+ Years</span><span class="doctor-tag">Braces</span></div>
+          <p style="font-size:0.82rem;color:var(--grey-text);line-height:1.6;margin-bottom:1rem;">Expert in braces, aligners, and cosmetic treatments. Known for gentle approach and exceptional results in orthodontic care.</p>
+          <div class="doctor-socials">
+            <a href="#" class="social-btn">in</a>
+            <a href="#" class="social-btn">f</a>
+            <a href="#" class="social-btn">📷</a>
+          </div>
+          <button class="btn-book-doc" onclick="document.getElementById('appointment').scrollIntoView({behavior:'smooth'})">📅 Book Appointment</button>
+        </div>
+      </div>
+      <div class="doctor-card animate-in animate-in-delay-2">
+        <div class="doctor-img">
+          <div class="doctor-img-placeholder">👨‍⚕️</div>
+          <div class="doctor-overlay"><h3>Dr. Dental Surgeon</h3><p>Root Canal Specialist</p></div>
+        </div>
+        <div class="doctor-body">
+          <div class="doctor-tags"><span class="doctor-tag">BDS, MDS</span><span class="doctor-tag">10+ Years</span><span class="doctor-tag">Endodontics</span></div>
+          <p style="font-size:0.82rem;color:var(--grey-text);line-height:1.6;margin-bottom:1rem;">Specialist in root canal treatments, oral surgery, and dental emergencies. Highly skilled in complex cases with minimal discomfort techniques.</p>
+          <div class="doctor-socials">
+            <a href="#" class="social-btn">in</a>
+            <a href="#" class="social-btn">f</a>
+            <a href="#" class="social-btn">📷</a>
+          </div>
+          <button class="btn-book-doc" onclick="document.getElementById('appointment').scrollIntoView({behavior:'smooth'})">📅 Book Appointment</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BEFORE AFTER -->
+<section id="before-after" style="background:var(--grey-light);">
+  <div class="container">
+    <div class="section-header animate-in">
+      <div class="section-badge">Transformations</div>
+      <h2 class="section-title">Before & <span>After Results</span></h2>
+      <p class="section-sub">Real results from real patients — see the life-changing difference our treatments make.</p>
+    </div>
+    <div class="ba-grid">
+      <div class="ba-card animate-in">
+        <div class="ba-imgs">
+          <div class="ba-half"><div style="width:100%;height:200px;background:linear-gradient(135deg,#555,#888);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,0.5);font-size:2rem;">😕</div></div>
+          <div class="ba-half"><div style="width:100%;height:200px;background:linear-gradient(135deg,#1565C0,#00BCD4);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,0.8);font-size:2rem;">😁</div></div>
+          <span class="ba-label before">Before</span>
+          <span class="ba-label after">After</span>
+          <div class="ba-divider"></div>
+        </div>
+        <div class="ba-body"><h4>Teeth Whitening</h4><p>Dramatic shade improvement in single session</p></div>
+      </div>
+      <div class="ba-card animate-in animate-in-delay-1">
+        <div class="ba-imgs">
+          <div class="ba-half"><div style="width:100%;height:200px;background:linear-gradient(135deg,#444,#777);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,0.5);font-size:2rem;">🦷</div></div>
+          <div class="ba-half"><div style="width:100%;height:200px;background:linear-gradient(135deg,#0A1628,#1565C0);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,0.8);font-size:2rem;">✨</div></div>
+          <span class="ba-label before">Before</span>
+          <span class="ba-label after">After</span>
+          <div class="ba-divider"></div>
+        </div>
+        <div class="ba-body"><h4>Smile Makeover</h4><p>Complete transformation with veneers & whitening</p></div>
+      </div>
+      <div class="ba-card animate-in animate-in-delay-2">
+        <div class="ba-imgs">
+          <div class="ba-half"><div style="width:100%;height:200px;background:linear-gradient(135deg,#556,#889);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,0.5);font-size:2rem;">😬</div></div>
+          <div class="ba-half"><div style="width:100%;height:200px;background:linear-gradient(135deg,#1976D2,#42A5F5);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,0.8);font-size:2rem;">😊</div></div>
+          <span class="ba-label before">Before</span>
+          <span class="ba-label after">After</span>
+          <div class="ba-divider"></div>
+        </div>
+        <div class="ba-body"><h4>Braces Treatment</h4><p>Perfect alignment achieved over 18 months</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="container">
+    <div class="section-header animate-in">
+      <div class="section-badge">Our Clinic</div>
+      <h2 class="section-title">Clinic <span>Gallery</span></h2>
+      <p class="section-sub">Take a virtual tour of our modern, comfortable dental facility designed with your comfort in mind.</p>
+    </div>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<div id="lightbox"><span id="lightbox-close" onclick="closeLightbox()">✕</span><img id="lightbox-img" src="" alt="Gallery"></div>
+
+<!-- GOOGLE RATING BANNER -->
+<div style="background:white;padding:3rem 0;border-top:1px solid var(--grey-mid);border-bottom:1px solid var(--grey-mid);">
+  <div class="container">
+    <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:3rem;text-align:center;">
+      <div>
+        <div style="font-size:4rem;font-weight:900;color:var(--navy);line-height:1;font-family:'Poppins',sans-serif;">4.9</div>
+        <div style="color:#FBBC04;font-size:1.4rem;margin:0.3rem 0;">★★★★★</div>
+        <div style="font-size:0.82rem;color:var(--grey-text);font-weight:500;">159 Google Reviews</div>
+      </div>
+      <div style="flex:1;min-width:220px;max-width:320px;">
+        <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.5rem;"><span style="font-size:0.8rem;width:12px;color:var(--grey-text);">5</span><div style="flex:1;height:8px;background:var(--grey-mid);border-radius:4px;overflow:hidden;"><div style="width:92%;height:100%;background:#FBBC04;border-radius:4px;"></div></div></div>
+        <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.5rem;"><span style="font-size:0.8rem;width:12px;color:var(--grey-text);">4</span><div style="flex:1;height:8px;background:var(--grey-mid);border-radius:4px;overflow:hidden;"><div style="width:6%;height:100%;background:#FBBC04;border-radius:4px;"></div></div></div>
+        <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.5rem;"><span style="font-size:0.8rem;width:12px;color:var(--grey-text);">3</span><div style="flex:1;height:8px;background:var(--grey-mid);border-radius:4px;overflow:hidden;"><div style="width:2%;height:100%;background:#FBBC04;border-radius:4px;"></div></div></div>
+        <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.5rem;"><span style="font-size:0.8rem;width:12px;color:var(--grey-text);">2</span><div style="flex:1;height:8px;background:var(--grey-mid);border-radius:4px;overflow:hidden;"><div style="width:1%;height:100%;background:#FBBC04;border-radius:4px;"></div></div></div>
+        <div style="display:flex;align-items:center;gap:0.5rem;"><span style="font-size:0.8rem;width:12px;color:var(--grey-text);">1</span><div style="flex:1;height:8px;background:var(--grey-mid);border-radius:4px;overflow:hidden;"><div style="width:1%;height:100%;background:#FBBC04;border-radius:4px;"></div></div></div>
+      </div>
+      <div>
+        <div style="font-size:0.88rem;color:var(--text-mid);font-weight:500;margin-bottom:1rem;max-width:220px;line-height:1.5;">Verified by Google Maps. Join 5000+ happy patients who trust Smile ZONE.</div>
+        <a href="https://maps.app.goo.gl/5p6kVL5Mo1VuCKf58" target="_blank" style="display:inline-flex;align-items:center;gap:0.5rem;background:#4285F4;color:white;padding:0.8rem 1.5rem;border-radius:50px;text-decoration:none;font-weight:700;font-size:0.85rem;">
+          <span style="font-size:1rem;">G</span> See All Reviews on Google
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="container">
+    <div class="section-header animate-in">
+      <div class="section-badge">Patient Reviews</div>
+      <h2 class="section-title">What Our Patients <span>Say</span></h2>
+      <p class="section-sub">Don't just take our word for it — hear from the thousands of patients who trust us with their smiles.</p>
+    </div>
+    <div class="testimonials-slider" id="testimonialsGrid"></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="section-header animate-in">
+      <div class="section-badge">FAQs</div>
+      <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+      <p class="section-sub">Everything you need to know about our services and treatments.</p>
+    </div>
+    <div class="faq-list" id="faqList"></div>
+  </div>
+</section>
+
+<!-- APPOINTMENT -->
+<section id="appointment">
+  <div class="container">
+    <div class="section-header animate-in">
+      <div class="section-badge">Book Now</div>
+      <h2 class="section-title">Book Your <span>Appointment</span></h2>
+      <p class="section-sub">Fill in your details and we'll connect with you instantly on WhatsApp to confirm your appointment.</p>
+    </div>
+    <div class="appt-card animate-in">
+      <div class="appt-grid">
+        <div class="form-group"><label class="form-label">Full Name *</label><input class="form-input" type="text" id="f-name" placeholder="Your full name"></div>
+        <div class="form-group"><label class="form-label">Mobile Number *</label><input class="form-input" type="tel" id="f-phone" placeholder="+91 XXXXX XXXXX"></div>
+        <div class="form-group"><label class="form-label">Email Address</label><input class="form-input" type="email" id="f-email" placeholder="your@email.com"></div>
+        <div class="form-group"><label class="form-label">Age</label><input class="form-input" type="number" id="f-age" placeholder="Your age" min="1" max="120"></div>
+        <div class="form-group"><label class="form-label">Gender</label>
+          <select class="form-select" id="f-gender">
+            <option value="">Select gender</option>
+            <option>Male</option><option>Female</option><option>Other</option>
+          </select>
+        </div>
+        <div class="form-group"><label class="form-label">Treatment Required</label>
+          <select class="form-select" id="f-treatment">
+            <option value="">Select treatment</option>
+            <option>Dental Cleaning</option><option>Root Canal Treatment</option>
+            <option>Tooth Extraction</option><option>Dental Implants</option>
+            <option>Teeth Whitening</option><option>Braces</option>
+            <option>Aligners</option><option>Smile Makeover</option>
+            <option>Kids Dentistry</option><option>Dental Filling</option>
+            <option>Crowns & Bridges</option><option>Emergency Dental Care</option>
+            <option>Other / Consultation</option>
+          </select>
+        </div>
+        <div class="form-group"><label class="form-label">Preferred Date</label><input class="form-input" type="date" id="f-date"></div>
+        <div class="form-group"><label class="form-label">Preferred Time</label>
+          <select class="form-select" id="f-time">
+            <option value="">Select time</option>
+            <option>9:00 AM</option><option>10:00 AM</option><option>11:00 AM</option>
+            <option>12:00 PM</option><option>2:00 PM</option><option>3:00 PM</option>
+            <option>4:00 PM</option><option>5:00 PM</option><option>6:00 PM</option>
+            <option>7:00 PM</option>
+          </select>
+        </div>
+        <div class="form-group appt-full"><label class="form-label">Message / Additional Information</label><textarea class="form-textarea" id="f-message" placeholder="Any specific concerns or questions..."></textarea></div>
+        <div class="appt-full"><button class="btn-submit" onclick="submitAppointment()">💬 Book via WhatsApp</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="section-header animate-in">
+      <div class="section-badge">Get In Touch</div>
+      <h2 class="section-title">Visit <span>Our Clinic</span></h2>
+      <p class="section-sub">We're conveniently located and always ready to welcome you. Come in for a consultation anytime.</p>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <div class="contact-cards">
+          <div class="contact-card animate-in">
+            <div class="contact-icon">📍</div>
+            <div class="contact-info"><h4>Clinic Address</h4><p>House O, 9, Gali No. 17, Block O, Brahampuri, Seelampur, Delhi – 110053</p></div>
+          </div>
+          <div class="contact-card animate-in animate-in-delay-1">
+            <div class="contact-icon">📞</div>
+            <div class="contact-info"><h4>Phone Number</h4><a href="tel:+919354251664">+91 93542 51664</a></div>
+          </div>
+          <div class="contact-card animate-in animate-in-delay-2">
+            <div class="contact-icon">💬</div>
+            <div class="contact-info"><h4>WhatsApp</h4><a href="https://wa.me/919354251664" target="_blank">+91 93542 51664</a></div>
+          </div>
+          <div class="contact-card animate-in animate-in-delay-3">
+            <div class="contact-icon">📧</div>
+            <div class="contact-info"><h4>Email</h4><a href="mailto:info@smilezone.in">info@smilezone.in</a></div>
+          </div>
+        </div>
+        <div class="hours-card animate-in">
+          <h4>🕐 Working Hours</h4>
+          <div class="hours-row"><span>Monday – Saturday</span><span style="color:#25D366;font-weight:700;">Open 24 Hours</span></div>
+          <div class="hours-row"><span>Sunday</span><span style="color:#25D366;font-weight:700;">Open 24 Hours</span></div>
+          <div class="hours-row" style="border:none;margin-top:0.5rem;padding-top:0.5rem;background:var(--sky-pale);border-radius:8px;padding:0.6rem 0.8rem;"><span style="color:var(--sky);font-size:0.8rem;">⭐ 4.9 · 159 Google Reviews · Open 24/7 for Emergencies</span></div>
+        </div>
+        <a href="https://maps.app.goo.gl/5p6kVL5Mo1VuCKf58" target="_blank" style="display:inline-flex;align-items:center;gap:0.5rem;margin-top:1rem;background:linear-gradient(135deg,var(--sky),#1565C0);color:white;padding:0.8rem 1.6rem;border-radius:50px;text-decoration:none;font-weight:700;font-size:0.88rem;box-shadow:0 6px 20px rgba(33,150,243,0.35);transition:all 0.3s;" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='none'">📍 Get Directions on Google Maps</a>
+      </div>
+      <div class="map-container animate-in animate-in-delay-2" style="display:flex;flex-direction:column;gap:0;">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.0!2d77.2830!3d28.6560!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfb2f7e7bdf0f%3A0x1a8e4b3c2d5f6a7b!2sSmile%20ZONE%20Dental%20Clinic!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" allowfullscreen loading="lazy" style="width:100%;height:360px;border:none;border-radius:20px 20px 0 0;"></iframe>
+        <a href="https://maps.app.goo.gl/5p6kVL5Mo1VuCKf58" target="_blank" style="display:flex;align-items:center;justify-content:center;gap:0.6rem;background:linear-gradient(135deg,#0A1628,#1565C0);color:white;padding:1rem;border-radius:0 0 20px 20px;text-decoration:none;font-weight:700;font-size:0.9rem;">
+          📍 Open in Google Maps · House O, 9, Gali No. 17, Block O, Brahampuri, Seelampur, Delhi 110053
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo" style="margin-bottom:1rem;">
+          <span class="nav-logo-icon">🦷</span>
+          <div class="nav-logo-text" style="color:white;">Smile ZONE<span>Dental Clinic</span></div>
+        </div>
+        <p>Advanced dental care with a personal touch. Your smile is our passion and our promise.</p>
+        <div class="footer-social">
+          <a href="#">f</a><a href="#">in</a><a href="#">📷</a><a href="https://wa.me/919354251664">💬</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#doctors">Our Doctors</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#appointment">Book Appointment</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Dental Cleaning</a></li>
+          <li><a href="#services">Root Canal</a></li>
+          <li><a href="#services">Dental Implants</a></li>
+          <li><a href="#services">Teeth Whitening</a></li>
+          <li><a href="#services">Braces & Aligners</a></li>
+          <li><a href="#services">Smile Makeover</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+919354251664">📞 +91 93542 51664</a></li>
+          <li><a href="https://wa.me/919354251664">💬 WhatsApp Us</a></li>
+          <li><a href="mailto:info@smilezone.in">📧 info@smilezone.in</a></li>
+          <li><a href="https://maps.app.goo.gl/5p6kVL5Mo1VuCKf58" target="_blank">📍 Seelampur, Delhi 110053</a></li>
+          <li><a href="#">🕐 Open 24 Hours · All Days</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Smile ZONE Dental Clinic. All rights reserved.</p>
+      <p style="color:rgba(255,255,255,0.3);">Designed with ❤️ for your smile</p>
+    </div>
+  </div>
+</footer>
+
+<!-- POPUP -->
+<div id="popup">
+  <div class="popup-card">
+    <div class="popup-icon">✅</div>
+    <h3>Appointment Requested!</h3>
+    <p>Your appointment request is being sent via WhatsApp. We'll confirm your slot shortly!</p>
+    <button class="btn-popup-close" onclick="closePopup()">Got it!</button>
+  </div>
+</div>
+
+<script>
+// ---- DATA ----
+const services = [
+  {icon:'🧽', name:'Dental Cleaning', desc:'Professional scaling and polishing to remove plaque, tartar and stains for a fresh, healthy smile.'},
+  {icon:'🔧', name:'Root Canal Treatment', desc:'Painless endodontic treatment to save your natural tooth and eliminate infection effectively.'},
+  {icon:'🦷', name:'Tooth Extraction', desc:'Safe and gentle tooth removal procedures including surgical extractions with minimal discomfort.'},
+  {icon:'🔩', name:'Dental Implants', desc:'Permanent titanium implants that look, feel and function exactly like your natural teeth.'},
+  {icon:'✨', name:'Teeth Whitening', desc:'Advanced whitening treatments that brighten your smile by several shades in a single visit.'},
+  {icon:'😁', name:'Braces', desc:'Traditional metal and ceramic braces for correcting misaligned teeth and bite issues effectively.'},
+  {icon:'🫥', name:'Aligners', desc:'Clear, removable aligner systems for discreet teeth straightening without metal brackets.'},
+  {icon:'💎', name:'Smile Makeover', desc:'Comprehensive cosmetic treatment combining veneers, whitening, and contouring for a dream smile.'},
+  {icon:'👶', name:'Kids Dentistry', desc:'Child-friendly dental care in a fun environment to make dentistry a positive experience for children.'},
+  {icon:'🔲', name:'Dental Filling', desc:'Tooth-coloured composite fillings that restore damaged teeth while matching your natural tooth colour.'},
+  {icon:'👑', name:'Crowns & Bridges', desc:'Custom ceramic crowns and bridges that restore function and aesthetics to damaged or missing teeth.'},
+  {icon:'🚨', name:'Emergency Dental Care', desc:'Prompt treatment for dental emergencies including severe pain, broken teeth or lost fillings.'},
+];
+
+const gallery = [
+  {src:'/mnt/user-data/uploads/1782725571985_image.png', label:'Treatment Room'},
+  {src:'/mnt/user-data/uploads/1782725576556_image.png', label:'Consultation Desk'},
+  {src:'/mnt/user-data/uploads/1782725581497_image.png', label:'Sterilization Area'},
+  {src:'/mnt/user-data/uploads/1782725585363_image.png', label:'Dental Posters & Info'},
+  {src:'/mnt/user-data/uploads/1782725588473_image.png', label:'Dental Chair & Equipment'},
+  {src:'/mnt/user-data/uploads/1782725469717_image.png', label:'Google Reviews — 4.9★'},
+];
+
+const testimonials = [
+  {name:'Nazaf Ali', role:'Root Canal Patient', text:'I had a great experience with Dr. Hasnain. I visited for discomfort in one of my teeth and was guided thoroughly — it turned out to be an infection in an old RCT-treated tooth. The doctor explained everything clearly and patiently. Very professional and reassuring.', initials:'NA', time:'4 months ago'},
+  {name:'Mirza Ghalib Sahab', role:'Dental Patient', text:'I had severe tooth pain, but the team here treated me with exceptional care and professionalism. The staff was warm, attentive, and made me feel completely at ease. Thanks to their excellent treatment, I\'m now pain-free and feeling great. Highly recommended!', initials:'MG', time:'9 months ago'},
+  {name:'Shelly', role:'Patient', text:'My brother had a big tooth problem. Doctor Sahib treated it very well. Now all my brother\'s teeth are fine. He got a very good treatment at Smile Zone Dental Clinic 🦷', initials:'SH', time:'6 months ago'},
+  {name:'Rizwan Haider', role:'Root Canal Patient', text:'My recent visit to Smile Zone for a root canal was fantastic from start to finish. I am a very nervous patient, but Dr. Hasnain was incredibly kind and reassuring. He explained every step of the procedure and checked in to make sure I was comfortable throughout.', initials:'RH', time:'9 months ago'},
+  {name:'Deepak Kumar', role:'Bridge Treatment Patient', text:'I had an excellent experience with Smile Zone Dental Clinic. Doctor did a wonderful job fixing a gap in my teeth with a bridge, and the results look and feel completely natural. Very happy with the care and attention given throughout the process.', initials:'DK', time:'9 months ago'},
+  {name:'Aaron Stone', role:'Dental Patient', text:'I witnessed the civility and the impeccable treatment from the certified doctor here. I was feeling a little ache in my right side teeth, visited the clinic, and the doctor and staff handled everything brilliantly. Professional, polite, and highly skilled team.', initials:'AS', time:'10 months ago'},
+  {name:'Bushra Abbasi', role:'Patient', text:'Well established clinic and well educated doctors team. I suggest everyone to go to the clinic and get your check-up done under experienced doctor\'s supervision. Very clean, organized, and professional environment.', initials:'BA', time:'10 months ago'},
+  {name:'Drishti Singh', role:'Emergency Patient', text:'Best dental service provided by the Doctor even in midnight. Really helpful and highly recommended 👍👍👍', initials:'DS', time:'10 months ago'},
+  {name:'HIMANSHU ARORA', role:'Regular Patient', text:'I have visited the clinic many times. Dr Hasnain\'s behaviour is very good and he gives excellent treatment. Dr Hasnain\'s staff is very supportive and always welcoming.', initials:'HA', time:'10 months ago'},
+  {name:'Samad Saifi', role:'Dental Patient', text:'Excellent service and caring staff. Had severe tooth pain but they treated me with great care and now I\'m completely fine. Highly recommended for anyone looking for the best dental care in the area.', initials:'SS', time:'10 months ago'},
+  {name:'Salman Qureshi', role:'Patient', text:'Nice clinic, very cooperative nature of doctor, clean ambience, reasonable charges. Highly recommend to others. The entire team is professional and the clinic maintains great hygiene standards.', initials:'SQ', time:'9 months ago'},
+  {name:'Eshu Sandhu', role:'Patient', text:'Best service, good behaviour from Dr. Hussain. I highly recommend to all — 10/10 for services including teeth whitening, bonding, check-ups, cosmetic procedures, dental implants and much more!', initials:'ES', time:'9 months ago'},
+];
+
+const faqs = [
+  {q:'Is Root Canal Treatment painful?', a:'Modern root canal treatment is virtually painless. We use advanced local anaesthesia and the latest techniques to ensure you feel minimal to no discomfort throughout the procedure. Most patients are surprised at how comfortable the treatment is.'},
+  {q:'How much does Teeth Whitening cost?', a:'Teeth whitening costs vary based on the type of treatment chosen (in-clinic or take-home kit). We offer multiple affordable options. Please book a consultation for an exact quote tailored to your needs and desired shade.'},
+  {q:'Do you treat children?', a:'Absolutely! We have specialized paediatric dentistry services. Our child-friendly environment and gentle approach make dental visits a positive experience for kids from toddlers to teenagers.'},
+  {q:'Do you accept emergency patients?', a:'Yes, we always try to accommodate emergency dental cases. For severe dental emergencies, please call us directly at +91 93542 51664 or WhatsApp us and we will provide immediate guidance and schedule you as soon as possible.'},
+  {q:'How often should I visit the dentist?', a:'We recommend a routine check-up and cleaning every 6 months. However, patients with certain conditions like gum disease or a high risk of cavities may need to come in more frequently as advised by your dentist.'},
+  {q:'Are dental implants safe?', a:'Dental implants have a very high success rate (over 95%) and are considered the gold standard for replacing missing teeth. They are safe, durable and designed to last a lifetime with proper care.'},
+  {q:'How long do braces take to work?', a:'The duration varies depending on the complexity of your case. On average, braces treatment takes 12 to 24 months. Clear aligners may be faster for mild to moderate cases. We\'ll give you a realistic timeline at your initial consultation.'},
+];
+
+// ---- RENDER SERVICES ----
+const sg = document.getElementById('servicesGrid');
+services.forEach((s,i)=>{
+  sg.innerHTML += `<div class="service-card animate-in animate-in-delay-${i%4}" style="transition-delay:${(i%4)*0.1}s">
+    <div class="service-img"><div class="service-img-placeholder">${s.icon}</div></div>
+    <div class="service-body">
+      <span class="service-icon">${s.icon}</span>
+      <h3>${s.name}</h3>
+      <p>${s.desc}</p>
+      <div class="service-btns">
+        <a href="#appointment" class="btn-learn">Learn More</a>
+        <a href="#appointment" class="btn-book-s">Book Now</a>
+      </div>
+    </div>
+  </div>`;
+});
+
+// ---- RENDER GALLERY ----
+const gg = document.getElementById('galleryGrid');
+gallery.forEach((g,i)=>{
+  const isFirst = i === 0;
+  gg.innerHTML += `<div class="gallery-item${isFirst?' style=\"grid-column:span 2\"':''}" onclick="openLightbox('${g.src}','${g.label}')">
+    ${g.src ? `<img src="${g.src}" alt="${g.label}" loading="lazy" onerror="this.parentElement.innerHTML='<div class=gallery-placeholder><span style=font-size:3rem>🏥</span><span>${g.label}</span></div>'">` 
+    : `<div class="gallery-placeholder">${g.placeholder||'🏥'}<span>${g.label}</span></div>`}
+    <div class="gallery-overlay">🔍</div>
+  </div>`;
+});
+
+// ---- RENDER TESTIMONIALS ----
+const tg = document.getElementById('testimonialsGrid');
+testimonials.forEach(t=>{
+  tg.innerHTML += `<div class="testimonial-card animate-in">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.8rem;">
+      <div class="t-stars">★★★★★</div>
+      <span style="font-size:0.72rem;color:var(--grey-text);">${t.time||''}</span>
+    </div>
+    <p class="t-text">"${t.text}"</p>
+    <div class="t-author">
+      <div class="t-avatar">${t.initials}</div>
+      <div><div class="t-name">${t.name}</div><div class="t-role">${t.role}</div></div>
+      <a href="https://maps.app.goo.gl/5p6kVL5Mo1VuCKf58" target="_blank" title="Google Review" style="margin-left:auto;font-weight:800;font-size:1rem;color:#4285F4;text-decoration:none;background:#E8F0FE;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;">G</a>
+    </div>
+  </div>`;
+});
+
+// ---- RENDER FAQs ----
+const fl = document.getElementById('faqList');
+faqs.forEach((f,i)=>{
+  fl.innerHTML += `<div class="faq-item animate-in">
+    <div class="faq-q" onclick="toggleFaq(this)">
+      <span>${f.q}</span><span class="faq-icon">+</span>
+    </div>
+    <div class="faq-a">${f.a}</div>
+  </div>`;
+});
+
+// ---- FAQ TOGGLE ----
+function toggleFaq(el){
+  const item = el.parentElement;
+  const a = item.querySelector('.faq-a');
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>{
+    i.classList.remove('open');
+    i.querySelector('.faq-a').classList.remove('open');
+  });
+  if(!isOpen){ item.classList.add('open'); a.classList.add('open'); }
+}
+
+// ---- LIGHTBOX ----
+function openLightbox(src,label){
+  if(!src) return;
+  document.getElementById('lightbox-img').src = src;
+  document.getElementById('lightbox').classList.add('active');
+}
+function closeLightbox(){ document.getElementById('lightbox').classList.remove('active'); }
+document.getElementById('lightbox').addEventListener('click',function(e){ if(e.target===this) closeLightbox(); });
+
+// ---- APPOINTMENT WHATSAPP ----
+function submitAppointment(){
+  const name = document.getElementById('f-name').value || 'Not provided';
+  const phone = document.getElementById('f-phone').value || 'Not provided';
+  const email = document.getElementById('f-email').value || 'Not provided';
+  const age = document.getElementById('f-age').value || 'Not provided';
+  const gender = document.getElementById('f-gender').value || 'Not provided';
+  const treatment = document.getElementById('f-treatment').value || 'Not provided';
+  const date = document.getElementById('f-date').value || 'Not provided';
+  const time = document.getElementById('f-time').value || 'Not provided';
+  const message = document.getElementById('f-message').value || 'None';
+  if(!document.getElementById('f-name').value || !document.getElementById('f-phone').value){
+    alert('Please fill in your Name and Mobile Number to continue.');
+    return;
+  }
+  const text = `🦷 *New Appointment Request*\n\n*Patient Name:* ${name}\n*Mobile:* ${phone}\n*Email:* ${email}\n*Age:* ${age}\n*Gender:* ${gender}\n*Treatment:* ${treatment}\n*Preferred Date:* ${date}\n*Preferred Time:* ${time}\n*Message:* ${message}\n\n_Sent from Smile ZONE Website_`;
+  window.open(`https://wa.me/919354251664?text=${encodeURIComponent(text)}`, '_blank');
+  document.getElementById('popup').classList.add('active');
+}
+function closePopup(){ document.getElementById('popup').classList.remove('active'); }
+
+// ---- NAVBAR SCROLL ----
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll',()=>{
+  const st = window.scrollY;
+  navbar.classList.toggle('scrolled', st > 60);
+  document.getElementById('scroll-progress').style.width = (st/(document.body.scrollHeight-window.innerHeight)*100)+'%';
+  document.getElementById('backTop').classList.toggle('visible', st > 400);
+});
+
+// ---- MOBILE MENU ----
+function toggleMobile(){ document.getElementById('mobileMenu').classList.toggle('open'); }
+function closeMobile(){ document.getElementById('mobileMenu').classList.remove('open'); }
+
+// ---- DARK MODE ----
+const darkBtn = document.getElementById('darkToggle');
+darkBtn.addEventListener('click',()=>{
+  document.body.classList.toggle('dark');
+  darkBtn.textContent = document.body.classList.contains('dark') ? '☀️' : '🌙';
+});
+
+// ---- CUSTOM CURSOR ----
+const cursor = document.getElementById('cursor');
+document.addEventListener('mousemove',e=>{ cursor.style.left=(e.clientX-10)+'px'; cursor.style.top=(e.clientY-10)+'px'; });
+document.addEventListener('mousedown',()=>cursor.style.transform='scale(1.8)');
+document.addEventListener('mouseup',()=>cursor.style.transform='scale(1)');
+
+// ---- INTERSECTION OBSERVER (animate-in) ----
+const obs = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('visible'); });
+}, {threshold:0.1});
+document.querySelectorAll('.animate-in').forEach(el=>obs.observe(el));
+
+// ---- COUNTER ANIMATION ----
+function animateCounter(el, target, dur=2000){
+  let start=0, step=target/dur*16;
+  const run = ()=>{
+    start = Math.min(start+step, target);
+    el.textContent = Math.floor(start).toLocaleString();
+    if(start < target) requestAnimationFrame(run);
+  };
+  run();
+}
+const counterObs = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      const el = e.target;
+      const target = parseInt(el.dataset.target);
+      animateCounter(el, target);
+      counterObs.unobserve(el);
+    }
+  });
+},{threshold:0.5});
+document.querySelectorAll('.count').forEach(el=>counterObs.observe(el));
+
+// Hero counters
+animateCounter(document.getElementById('c1'), 5000);
+animateCounter(document.getElementById('c2'), 159);
+// Rating shown as 4.9 fixed
+document.getElementById('c3').textContent = '4.9';
+
+// ---- LOADER ----
+window.addEventListener('load',()=>{
+  setTimeout(()=>document.getElementById('loader').classList.add('hidden'), 2000);
+  // Re-observe newly added animated elements
+  setTimeout(()=>document.querySelectorAll('.animate-in').forEach(el=>obs.observe(el)), 100);
+});
+</script>
+</body>
+</html>
